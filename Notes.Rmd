@@ -1,0 +1,10 @@
+
+Below, I'm reading in some data!
+
+:)
+
+```{r}
+library(tidyverse)
+my_data <- read_csv("https://daseh.org/data/Baltimore_rainfall_HamiltonAve.csv")
+```
+
